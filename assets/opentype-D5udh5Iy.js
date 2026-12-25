@@ -1,0 +1,1 @@
+import{t as e}from"./opentype-DVeTbsIe.js";export default e();
