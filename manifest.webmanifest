@@ -1,0 +1,14 @@
+{
+  "id": "./", "name": "Vector Edit", "short_name": "Vector Edit", "lang": "pt-BR",
+  "description": "Editor vetorial profissional no navegador: desenho, texto, cores, efeitos e exportação em SVG, PNG e PDF.",
+  "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#eeeff1", "theme_color": "#2f3bd6",
+  "categories": ["graphics", "design", "productivity"],
+  "icons": [
+    { "src": "favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" },
+    { "src": "icon-maskable.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ],
+  "file_handlers": [{ "action": "./", "accept": { "application/x-vectoredit+json": [".vedit"], "image/svg+xml": [".svg"], "application/pdf": [".pdf", ".ai"] } }],
+  "launch_handler": { "client_mode": "focus-existing" }
+}

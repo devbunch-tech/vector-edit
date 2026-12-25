@@ -1,0 +1,1 @@
+export{t as installPwa}from"./pwa-C9NrcsK4.js";
